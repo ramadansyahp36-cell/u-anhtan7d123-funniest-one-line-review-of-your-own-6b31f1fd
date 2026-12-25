@@ -10,7 +10,7 @@ import hashlib
 import os
 import sys
 
-ENTRY = 'Two stars: 2026 promised a glow-up, but the lead spent it refreshing his bank app, reheating coffee, and calling naps character development.'
+ENTRY = '★☆☆☆☆ 2026: the lead automated everything except getting up — 47 alarms, one untouched gym bag, and a fridge light that saw him more than his friends did.'
 MAX_CHARS = 200
 
 
