@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""Funniest One-Line Review of Your Own Life in 2026 — entry program.
+"""One Star, Forty-Seven Alarms — one-line review of my own 2026.
 
-Writes the one-line entry (at most 200 characters) to
-/output/entry.txt, or to a path given as the first argument.
-Offline and deterministic; standard library only.
+The joke: I automated my whole year except waking up, so the alarms
+quit, the gym bag vanished, and the fridge light became family.
+Writes that single line (max 200 chars, one star) to /output/entry.txt,
+or to a path given as the first argument. Offline, deterministic,
+standard library only; validates length and clean single-line form,
+then read-back checks the exact bytes it wrote.
 """
 
 import hashlib
 import os
 import sys
 
-ENTRY = '★☆☆☆☆ I automated all of 2026 except waking up: 47 alarms resigned, my gym bag entered witness protection, and the fridge light is my emergency contact.'
+ENTRY = '★☆☆☆☆ I automated all of 2026 except waking up — 47 alarms quit, my gym bag entered witness protection, and the fridge light is now my emergency contact.'
 MAX_CHARS = 200
 
 
