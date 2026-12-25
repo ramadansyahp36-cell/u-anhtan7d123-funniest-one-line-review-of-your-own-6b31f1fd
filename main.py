@@ -10,7 +10,7 @@ import hashlib
 import os
 import sys
 
-ENTRY = '★☆☆☆☆ 2026: the lead automated everything except getting up — 47 alarms, one untouched gym bag, and a fridge light that saw him more than his friends did.'
+ENTRY = '★☆☆☆☆ I automated all of 2026 except waking up: 47 alarms quit, my gym bag entered witness protection, and my fridge light is now my emergency contact.'
 MAX_CHARS = 200
 
 
